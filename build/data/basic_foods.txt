@@ -1,0 +1,24 @@
+almonds|164|nuts,protein,snack
+apple|95|fruit,sweet,snack
+banana|105|fruit,sweet,snack
+broccoli|55|vegetable,cruciferous,low_cal
+brown_rice|216|grain,whole,staple
+carrot|41|vegetable,root,low_cal
+chicken_breast|165|protein,meat,lean
+egg|50|egg
+eggs|155|protein,dairy,breakfast
+greek_yogurt|133|dairy,protein,probiotic
+mango|200|mango,summer,fruit,fresh,sweet
+meat|100|chicken,mutton,hen
+milk|103|dairy,calcium,protein
+nuts|100|ground nuts,nuts,badam,almonds
+oatmeal|307|grain,whole,breakfast
+omlet|150|egg,omlet,egg fry
+orange|62|fruit,sweet,snack
+quinoa|120|grain,whole,protein
+roti|40|roti,chapati,phulka
+salmon|208|protein,fish,omegAssignment3-RohanAkmal
+spinach|23|vegetable,leafy,low_cal
+sushi|12|sushi,japanese
+sweet_potato|103|vegetable,root,starch
+water|0|water,liquid,h20,drink

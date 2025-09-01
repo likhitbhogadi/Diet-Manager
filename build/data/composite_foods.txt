@@ -1,0 +1,65 @@
+biryani|chicken biryani,biryani
+brown_rice|2
+meat|2
+water|2
+---
+chicken_salad|protein,meal,salad
+almonds|0
+carrot|1
+chicken_breast|1
+spinach|2
+---
+egg biryani|egg,biryani,egg biryani
+brown_rice|5
+egg|5
+omlet|5
+water|5
+---
+greek_yogurt_parfait|breakfast,meal,sweet
+almonds|0
+banana|1
+greek_yogurt|1
+---
+high|da
+---
+litti chokha|litti chokha,litti
+milk|2
+salmon|2
+sweet_potato|2
+---
+mango lassi|mango lassi,mango,lassi,summer drink
+mango|2
+milk|2
+---
+mango soup|mango soup,mango,soup
+brown_rice|2
+milk|2
+sweet_potato|3
+---
+milk|3
+litti chokha|2
+milk|2
+sweet_potato|2
+---
+protein_smoothie|drink,protein,meal
+almonds|0
+banana|1
+greek_yogurt|0
+milk|1
+---
+salmon_bowl|protein,meal,healthy
+broccoli|1
+brown_rice|1
+carrot|1
+salmon|1
+---
+tiramisu icecream|tiramisu,icecream
+greek_yogurt|4
+milk|2
+---
+vegetable_stir_fry|vegetable,meal,asian
+broccoli|1
+brown_rice|1
+carrot|1
+spinach|1
+---
